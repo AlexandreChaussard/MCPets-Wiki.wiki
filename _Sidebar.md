@@ -6,3 +6,4 @@
   - [Setup your first pet](https://github.com/AlexandreChaussard/AdvancedPet-Wiki/wiki/Setup-your-first-pet)
   - [The Signal stick](https://github.com/AlexandreChaussard/AdvancedPet-Wiki/wiki/The-Signal-stick)
   - [Permissions](https://github.com/AlexandreChaussard/AdvancedPet-Wiki/wiki/Permissions)
+  - [Config file](https://github.com/AlexandreChaussard/AdvancedPet-Wiki/wiki/Config-file)
