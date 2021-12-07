@@ -11,3 +11,6 @@
 
 - MythicMobs
   - [Targeters](https://github.com/AlexandreChaussard/AdvancedPet-Wiki/wiki/MythicMobs-targeters)
+
+- WorldGuard
+  - [Flags](https://github.com/AlexandreChaussard/AdvancedPet-Wiki/wiki/Flags)
