@@ -1,2 +1,5 @@
 - Issues 
   - [Known bugs](https://github.com/AlexandreChaussard/AdvancedPet-Wiki/wiki/Known-bugs)
+
+- Tutorials
+  - [Setup your first pet](https://github.com/AlexandreChaussard/AdvancedPet-Wiki/wiki/Setup-your-first-pet)
