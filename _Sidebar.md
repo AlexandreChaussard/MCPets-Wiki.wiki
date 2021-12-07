@@ -1,2 +1,2 @@
-- Bugs 
+- Issues 
   - [Known bugs](https://github.com/AlexandreChaussard/AdvancedPet-Wiki/wiki/Known-bugs)
