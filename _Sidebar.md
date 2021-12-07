@@ -4,3 +4,4 @@
 
 - Tutorials
   - [Setup your first pet](https://github.com/AlexandreChaussard/AdvancedPet-Wiki/wiki/Setup-your-first-pet)
+  - [The Signal stick](https://github.com/AlexandreChaussard/AdvancedPet-Wiki/wiki/The-Signal-stick)
