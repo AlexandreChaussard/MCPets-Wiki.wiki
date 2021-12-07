@@ -7,3 +7,4 @@
   - [The Signal stick](https://github.com/AlexandreChaussard/AdvancedPet-Wiki/wiki/The-Signal-stick)
   - [Permissions](https://github.com/AlexandreChaussard/AdvancedPet-Wiki/wiki/Permissions)
   - [Config file](https://github.com/AlexandreChaussard/AdvancedPet-Wiki/wiki/Config-file)
+  - [Blacklisted words](https://github.com/AlexandreChaussard/AdvancedPet-Wiki/wiki/Blacklisted-words)
