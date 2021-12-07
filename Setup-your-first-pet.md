@@ -13,7 +13,7 @@ Second, **prepare the MythicMobs pet** :
 
 At this step, you should be able to spawn the MythicMob corresponding to the pet only using MythicMobs. For instance, give yourself an egg spawner using /mm e get <mobInternalName> and spawn it.
 The MythicMob have to be working properly and the model should be working as well.
-If not, please contact the vendor of the pet pack or have a look at the **common mistakes here**.
+If not, please contact the vendor of the pet pack or have a look at the [common mistakes here](https://github.com/AlexandreChaussard/AdvancedPet-Wiki/wiki/Common-mistakes).
 
 # Installing/Creating the pet files for AdvancedPet
 
@@ -39,7 +39,7 @@ Basically, prepare the order in your MythicMob mob file using the trigger ~onSig
 When it's done, add "YOUR_SIGNAL_TAG" in the list of Signals values in the AdvancedPet file of your pet.
 
 If you have several orders to give, just add them to the list.
-Refer to How to use the Signal stick to know how you can navigate through orders in game and cast them.
+Refer to [The Signal stick](https://github.com/AlexandreChaussard/AdvancedPet-Wiki/wiki/The-Signal-stick) to know how you can navigate through orders in game and cast them.
 
 # Testing the pet functionnalities
 
