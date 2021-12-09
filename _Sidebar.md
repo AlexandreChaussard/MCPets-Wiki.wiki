@@ -1,3 +1,4 @@
+- [Home page](https://github.com/AlexandreChaussard/AdvancedPet-Wiki/wiki)
 - Issues 
   - [Common mistakes](https://github.com/AlexandreChaussard/AdvancedPet-Wiki/wiki/Common-mistakes)
   - [Known bugs](https://github.com/AlexandreChaussard/AdvancedPet-Wiki/wiki/Known-bugs)
