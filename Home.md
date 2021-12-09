@@ -10,3 +10,7 @@ Check the [versioning section](https://github.com/AlexandreChaussard/AdvancedPet
 - ModelEngine r2.2.0 at least is needed
 - MythicMobs compatible with ModelEngine r2.2.0
 - (softdepend) add WorldGuard if you want to use the flags to manage pets
+
+## Looking for the source code ?
+
+Source code is available on [this GitHub](https://github.com/AlexandreChaussard/AdvancedPet).
