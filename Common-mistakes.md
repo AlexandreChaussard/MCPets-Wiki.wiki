@@ -19,3 +19,8 @@ If the pet doesn't spawn, then it's an issue with MythicMobs. So make sure to ha
 
 This is issue comes from ModelEngine. Usually it's because you're using the free demo version which only allows a limited amount of models : 
 - Buy the premium version of ModelEngine if you're in that case
+
+## My pet can't be named
+
+Since ModelEngine r2.3.0, name tag can only be showed through "name tag bones".
+Have a look at [their wiki](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Making-your-first-model#name-tags) to know how to set them up on your models.
