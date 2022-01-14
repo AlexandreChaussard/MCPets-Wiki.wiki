@@ -29,6 +29,15 @@ Copy the template inside the file available on this Git [here](https://github.co
 All features are commented to you know what it is used for and how it works.
 Some are optional, which means that you can remove them if you don't need it.
 
+## Adding a name tag to my pet (ModelEngine r2.3.0+)
+
+Since ModelEngine r2.3.0, you have to setup your own bone for name tag.
+So, to simply the creation process, the bone used for naming pet is preset has **tag_name**.
+What it means is that you just have to add a bone named **tag_name** for the pet's name to show up. Also, remember center its pivot point wherever you want, linking it to another bone if you want, animate it, etc...
+
+Here is a picture example for the Pikachu :
+![pikachu name tag positioning](https://i.postimg.cc/wBKkGrGQ/Screenshot-1.png)
+
 ## Learn how to use signals
 
 AdvancedPet allows you to send orders to your pet.
